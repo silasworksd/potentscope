@@ -10,6 +10,8 @@ int main() {
     rotate_matrix_half_turn();
     product_range();
     count_vowel_substrings_of_length();
+    dedup_sorted_in_place();
+    generate_spiral_matrix_trace();
     still_grove();
     ivory_summit();
     vivid_orbit();
